@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsvylsrsaba7r"
-path="res://.godot/imported/cenario_tela_aysu.jpeg-26e2b4b09c48be582b599c141eee99a9.ctex"
+uid="uid://qdx6x0t8qex0"
+path="res://.godot/imported/Shrine.jpg-98de7eff529a9e4bce80f270ef1a6609.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://cenario_tela_aysu.jpeg"
-dest_files=["res://.godot/imported/cenario_tela_aysu.jpeg-26e2b4b09c48be582b599c141eee99a9.ctex"]
+source_file="res://stages/char_select/Shrine.jpg"
+dest_files=["res://.godot/imported/Shrine.jpg-98de7eff529a9e4bce80f270ef1a6609.ctex"]
 
 [params]
 

@@ -1,6 +1,6 @@
 # AYSU
 Jogo de Luta para entrega no Trabalho Final da cadeira de POO
-Fase: Beta
+Fase: BEta
 
 # 1 frame == 5.25 u
 
@@ -41,3 +41,30 @@ Fases ate a entrega:
 - Beta (concluido)
 - Alpha (Concluido)
 - Finalizado atual :D
+
+## Fase Beta Atual:
+	Sistema de Hits 
+	Input buffer
+	Hit History
+	P1 and P2 logic
+	Animation Logic
+	State Machine Logic
+	State Logic
+	Hurtbox and Hitbox Logic
+	Hitstop Logic
+	Chars and Game managers
+	Health Bar and Hud Logic
+	Menu Logic
+	Frame Data logic (kinda)
+
+## limitação do jogo
+	O jogo se apresenta num estado de beta, em questão de lógica esta bem completo não tivemos tempo o suficiente para uma boa implementação gráfica, tendo que pegar sprites do Ryu e Ken do MvC2 (Marvel VS Campcom 2). Todavia isso é questão de tempo de produção
+	Além de que apresenta algumas quebras em questão de hitbox onde personagem conseguem ficar por cima de outros, problema apenas de alocação de hitbox e gravidade.
+	Os combos mesmo sendo registrador com frame data não parece ser muito interativo
+	É bem simples, porém funcional.
+	
+Feito por:
+	Cauã Bodolay
+	Erick Oliveira Arnou
+	João Pedro Fernandes
+	João Pedro Neto

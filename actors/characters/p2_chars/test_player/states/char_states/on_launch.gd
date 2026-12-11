@@ -22,10 +22,12 @@ var back_jump_state: P2State
 
 @onready
 var state_machine =$".."
-
+@onready var hit: AudioStreamPlayer = $"../../sfx/hit"
 
 func enter() -> void:
 	super()
+	hit.play()
+	parent.hurt.emit()
 	parent.velocity.y = -550
 	parent.launched_times += 1
 	parent.times_hited += 1

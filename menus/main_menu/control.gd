@@ -7,6 +7,7 @@ const SELECTION_SCENE_PATH := "res://menus/select_char/menu.tscn"
 @onready var sfx: AudioStreamPlayer = $sfx
 
 func _ready() -> void:
+	Bgm.stop()
 	# Garante estado limpo antes que o jogador escolha o modo]
 	intro.visible = true
 	intro.play()

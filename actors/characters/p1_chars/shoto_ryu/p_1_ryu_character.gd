@@ -8,7 +8,6 @@ var is_dead: bool = false
 
 func _ready() -> void:
 	super()
-	self.health = 250
 	health_bar.text_name = "Ryu"
 	health_bar.texture_path = "res://assets/icons/portraits/ryu_port.png"
 	health_bar.set_things()
@@ -19,7 +18,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	super(delta)
 	health_bar_config._set_sp(sp)
-	
+	health_bar_config._set_health(self.health)
 	if self.health <= 0 and !is_dead:
 		is_dead = true
 		state_machine.change_state(dead_state)

@@ -14,7 +14,7 @@ size = Vector2(1352.5, 42)
 
 [node name="stage_sprite" type="Sprite2D" parent="stage_propeties"]
 position = Vector2(640, 476.5)
-scale = Vector2(1, 0.67638886)
+scale = Vector2(1.04375, 0.67638886)
 texture = ExtResource("1_ndjmx")
 
 [node name="wall_right" type="StaticBody2D" parent="stage_propeties"]

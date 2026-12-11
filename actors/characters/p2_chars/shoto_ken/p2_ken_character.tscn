@@ -13820,7 +13820,7 @@ speed_scale = 0.45
 texture = ExtResource("2_5pegb")
 hframes = 21
 vframes = 20
-frame = 102
+frame = 167
 
 [node name="sprites_vfx" type="Sprite2D" parent="."]
 visible = false
@@ -14778,19 +14778,16 @@ metadata/_custom_type_script = "uid://wcdguvpe3i15"
 [node name="head_hurtbox" type="CollisionShape2D" parent="hurtbox_manager/counter_hurtbox_manager/counter_hurtbox_area"]
 position = Vector2(-11, 5)
 shape = SubResource("RectangleShape2D_k6smb")
-disabled = true
 debug_color = Color(0, 0, 1, 0.41960785)
 
 [node name="body_hurtbox" type="CollisionShape2D" parent="hurtbox_manager/counter_hurtbox_manager/counter_hurtbox_area"]
 position = Vector2(-20, 28.5)
 shape = SubResource("RectangleShape2D_jh4f6")
-disabled = true
 debug_color = Color(0, 0, 1, 0.41960785)
 
 [node name="body_hurtbox2" type="CollisionShape2D" parent="hurtbox_manager/counter_hurtbox_manager/counter_hurtbox_area"]
 position = Vector2(9.5, 23)
 shape = SubResource("RectangleShape2D_a4q6o")
-disabled = true
 debug_color = Color(0, 0, 1, 0.41960785)
 
 [node name="health" parent="." instance=ExtResource("52_k6smb")]

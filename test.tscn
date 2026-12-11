@@ -1,6 +1,33 @@
 [gd_scene load_steps=2 format=3 uid="uid://ch437fgimka13"]
 
-[ext_resource type="Script" uid="uid://d1xm06p75dhw2" path="res://test.gd" id="1_37kl0"]
+[sub_resource type="GDScript" id="GDScript_mf4mk"]
+script/source = "extends Node2D
+
+@export var charnode_path: NodePath
+
+var p1_scene: PackedScene
+var p2_scene: PackedScene
+
+var p1_instance: P1Character
+var p2_instance: P2Character
+
+func _ready() -> void:
+	
+	# GARANTE que CharsGlobals já está pronto
+	await get_tree().process_frame
+	
+	print(\"p1char_scene =\", CharsGlobals.p1char_scene)
+
+	if CharsGlobals.p1char_scene != \"\":
+		p1_scene = load(CharsGlobals.p1char_scene)
+	else:
+		print(\"Erro: p1char_scene está vazio\")
+		return
+
+	p1_instance = p1_scene.instantiate()
+	p1_instance.name = \"p1_instance\"
+	add_child(p1_instance)
+"
 
 [node name="test" type="Node2D"]
-script = ExtResource("1_37kl0")
+script = SubResource("GDScript_mf4mk")

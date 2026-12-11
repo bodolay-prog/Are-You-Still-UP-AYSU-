@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://cho44x8edrqnc" path="res://hud/healthbar/HealthBarP1.gd" id="1_gkwbf"]
 [ext_resource type="Texture2D" uid="uid://cmgpbabxuysuv" path="res://assets/icons/portraits/ken_port.png" id="2_cqc80"]
 [ext_resource type="Script" uid="uid://d2wkvk8hijwu" path="res://hud/healthbar/health_bar.gd" id="3_4k45s"]
-[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="4_6ohk1"]
+[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://assets/fonts/hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="4_6ohk1"]
 [ext_resource type="PackedScene" uid="uid://5668nu77mvsq" path="res://ui/combohits/combo_hitsP1.tscn" id="4_ncnku"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ncnku"]

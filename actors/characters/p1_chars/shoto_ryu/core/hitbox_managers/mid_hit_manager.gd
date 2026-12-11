@@ -3,17 +3,17 @@ extends mid_hit
 
 func _on__5_l_area_area_entered(area: Area2D) -> void:
 	if area.is_in_group("p2_hurtbox"):
-		on_hit(, 0, 200, 0)
+		on_hit(33, 38, 200, 70)
 	pass # Replace with function body.
 
 
 func _on__5_m_area_area_entered(area: Area2D) -> void:
 	if area.is_in_group("p2_hurtbox"):
-		on_hit(0, 20, 0, 0)
+		on_hit(27, 33, 350, 90)
 	pass # Replace with function body.
 
 
 func _on__5_h_area_area_entered(area: Area2D) -> void:
 	if area.is_in_group("p2_hurtbox"):
-		on_hit(0, 0, 0, 0)
+		on_hit(23, 38, 400, 95)
 	pass # Replace with function body.

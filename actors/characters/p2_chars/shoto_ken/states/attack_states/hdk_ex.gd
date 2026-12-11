@@ -38,7 +38,7 @@ func def_hadouken() -> void:
 	hdk_instance.pos = hdk_pos.global_position
 	hdk_instance.block_stun_frames = 30
 	hdk_instance.hit_stun_frames = 36
-	hdk_instance.damage = 600
+	hdk_instance.damage = 700
 	hdk_instance.knockback = 150 
 	hdk_instance.knockback_y = -200
 	

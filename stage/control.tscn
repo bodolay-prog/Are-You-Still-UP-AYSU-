@@ -1,13 +1,15 @@
 [gd_scene load_steps=12 format=3 uid="uid://chr65q4qo8sii"]
 
 [ext_resource type="Script" uid="uid://cpnxaq5b4226h" path="res://stage/control.gd" id="1_raam8"]
-[ext_resource type="Texture2D" uid="uid://cc8oneo3ds5j0" path="res://Ghosts.jpg" id="2_raam8"]
 [ext_resource type="Texture2D" uid="uid://dmlodgnu40o2c" path="res://assets/stages/ken_stage.png" id="3_n1jpt"]
 [ext_resource type="Texture2D" uid="uid://yms75yu7mbc5" path="res://assets/stages/ryu_stage.png" id="4_cjo8g"]
-[ext_resource type="FontFile" uid="uid://dtrwi5mjyg2h" path="res://hoshiko_satsuki/Hoshiko Satsuki.ttf" id="5_0auyg"]
+[ext_resource type="FontFile" uid="uid://dtrwi5mjyg2h" path="res://assets/fonts/hoshiko_satsuki/Hoshiko Satsuki.ttf" id="5_0auyg"]
 [ext_resource type="Texture2D" uid="uid://b7wk84775x373" path="res://assets/stages/training_stage.png" id="5_xg2ta"]
-[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="6_5o3e8"]
+[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://assets/fonts/hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="6_5o3e8"]
 [ext_resource type="AudioStream" uid="uid://b0w568dklt086" path="res://assets/sfx/na_vls/select_sfx.wav" id="7_5o3e8"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5o3e8"]
+load_path = "res://.godot/imported/Ghosts.jpg-19f1736b336495466f84f6755d169ec2.ctex"
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_raam8"]
 
@@ -34,7 +36,7 @@ script = ExtResource("1_raam8")
 modulate = Color(0, 0, 0, 1)
 position = Vector2(640.00006, 361.25)
 scale = Vector2(0.82965606, 1.3324075)
-texture = ExtResource("2_raam8")
+texture = SubResource("CompressedTexture2D_5o3e8")
 
 [node name="Control" type="Control" parent="."]
 anchors_preset = 0

@@ -28,11 +28,13 @@ func enter() -> void:
 	special.block_stun_frames = 10
 	special.knockback = -30
 	special.knockback_y = -83
+	special.damage = 550
 	special.ender_hit_stun_frames = 40
 	special.ender_block_stun_frames = 18
 	special.ender_knockback = 100
 	special.ender_knockback_y = -430
-
+	special.ender_damage = 700
+	
 func process_input() -> P1State:	
 
 	parent.move_and_slide()

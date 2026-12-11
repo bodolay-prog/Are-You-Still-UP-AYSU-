@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://c1sho0hhgeasc" path="res://core/managers/game_manager.gd" id="2_kuq2a"]
 [ext_resource type="PackedScene" uid="uid://ra4wjulawch3" path="res://stages/ken_stage/ken_stage.tscn" id="3_bynnv"]
 [ext_resource type="PackedScene" uid="uid://cy6etmmagty4k" path="res://core/camera/camera.tscn" id="4_cx04d"]
-[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="5_4ig2e"]
+[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://assets/fonts/hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="5_4ig2e"]
 [ext_resource type="Script" uid="uid://c72tw245yre38" path="res://hud/feedback/feedback.gd" id="6_aq3pv"]
 [ext_resource type="AudioStream" uid="uid://cwu431c4dl32l" path="res://assets/sfx/na_vls/ready3.wav" id="7_aq3pv"]
 [ext_resource type="PackedScene" uid="uid://1nald7aubhkq" path="res://ui/timer/timer.tscn" id="7_ng4m7"]

@@ -13,6 +13,11 @@ func _ready() -> void:
 		else:
 			print("Aviso: Nó no grupo 'map_selection' não é um botão:", node.name)
 
+func _process(delta: float) -> void:
+	
+	if Input.is_action_just_pressed("p1_back") or Input.is_action_just_pressed("p2_back"):
+			get_tree().change_scene_to_file("res://menus/select_char/menu.tscn")
+
 # Função única para todos os botões de cenário
 func _on_map_button_pressed(map_name: String) -> void:
 	# 1. Grava escolha

@@ -124,8 +124,8 @@ func _register_example_motions() -> void:
 	motions.append(had)
 	
 	var had2 = InputMotion.new("hadouken")
-	had2.add_step(2, 12, MatchMode.STRICT)
-	had2.add_step(6, 12, MatchMode.STRICT)
+	had2.add_step(2, 6, MatchMode.STRICT)
+	had2.add_step(6, 6, MatchMode.STRICT)
 	motions.append(had2)
 	
 	var tsm = InputMotion.new("tatsumaki")
@@ -141,13 +141,13 @@ func _register_example_motions() -> void:
 
 	var srk = InputMotion.new("shoryuken")
 	srk.add_step(6, 12, MatchMode.STRICT)
-	srk.add_step(2, 8, MatchMode.FUZZY)
-	srk.add_step(3, 8, MatchMode.FUZZY)
+	srk.add_step(2, 6, MatchMode.FUZZY)
+	srk.add_step(3, 6, MatchMode.FUZZY)
 	motions.append(srk)
 	
 	var srk2 = InputMotion.new("shoryuken")
 	srk2.add_step(6, 16, MatchMode.STRICT)
-	srk2.add_step(2, 12, MatchMode.FUZZY)
+	srk2.add_step(2, 12, MatchMode.STRICT)
 	srk2.add_step(6, 12, MatchMode.STRICT)
 	motions.append(srk2)
 

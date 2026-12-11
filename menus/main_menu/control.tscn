@@ -1,10 +1,10 @@
 [gd_scene load_steps=11 format=3 uid="uid://cwjaqid3pfwcg"]
 
 [ext_resource type="Script" uid="uid://c835isbctn42e" path="res://menus/main_menu/control.gd" id="1_qtu10"]
-[ext_resource type="Texture2D" uid="uid://dpxo3rd8h1wyi" path="res://street.jpg" id="2_ee4bf"]
+[ext_resource type="Texture2D" uid="uid://qdx6x0t8qex0" path="res://stages/char_select/Shrine.jpg" id="2_ee4bf"]
 [ext_resource type="VideoStream" uid="uid://ccy2h23txru8t" path="res://assets/intro/intro_real_real_real_real.ogv" id="2_ycw3r"]
-[ext_resource type="FontFile" uid="uid://dtrwi5mjyg2h" path="res://hoshiko_satsuki/Hoshiko Satsuki.ttf" id="3_ee4bf"]
-[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="4_ycw3r"]
+[ext_resource type="FontFile" uid="uid://dtrwi5mjyg2h" path="res://assets/fonts/hoshiko_satsuki/Hoshiko Satsuki.ttf" id="3_ee4bf"]
+[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://assets/fonts/hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="4_ycw3r"]
 [ext_resource type="Script" uid="uid://dggy0yjbesej3" path="res://menus/main_menu/game_name.gd" id="5_5gjwg"]
 [ext_resource type="Script" uid="uid://ce3xpe807fei4" path="res://menus/main_menu/buttons.gd" id="6_ycw3r"]
 [ext_resource type="AudioStream" uid="uid://c8wmgn7rs1d76" path="res://assets/bgm/main_menu_bgm.ogg" id="8_gqxwi"]

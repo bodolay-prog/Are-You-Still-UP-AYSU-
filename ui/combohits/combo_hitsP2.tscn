@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://brd7vgxurpnt5"]
 
 [ext_resource type="Script" uid="uid://bk473k68vydk1" path="res://ui/combohits/combos_hitsP2.gd" id="1_4l3i8"]
-[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="1_gyx1r"]
+[ext_resource type="FontFile" uid="uid://d3d1p6icmlj67" path="res://assets/fonts/hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf" id="1_gyx1r"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_gyx1r"]
 font = ExtResource("1_gyx1r")

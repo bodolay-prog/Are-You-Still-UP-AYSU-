@@ -216,11 +216,13 @@ func update_info() -> void:
 	
 	
 func p1_update_health() -> void:
+	print(p1_attack_damage)
 	health_p1._set_health(p1.health - p2_attack_damage)
 	p1.health -= p2_attack_damage
 
 	
 func p2_update_health() -> void:
+	print(p1_attack_damage)
 	health_p2._set_health(p2.health - p1_attack_damage)
 	p2.health -= p1_attack_damage
 
@@ -239,22 +241,27 @@ func reset_sp_health() -> void:
 func _process(delta: float) -> void:
 	
 	if p1 and p2:
+		if p2.health < 700:
+			p2.health = 10000
+		
+		if p1.health < 700:
+			p1.health = 10000
+			
 		update_info()
 		
 		if Input.is_action_just_pressed("p1_back"):
 			reset_sp_health()
-		
+			
+		if Input.is_action_just_pressed("p1_start") or Input.is_action_just_pressed("p2_start"):
+			get_tree().change_scene_to_file("res://menus/main_menu/control.tscn")
+	
 	if p1 and p1.is_on_floor():
 		p1_is_on_right_side()
 
 	if p2 and p2.is_on_floor():
 		p2_is_on_right_side()
 		
-	if p1.health <= 200:
-		p1.health = 10000
 	
-	if p2.health <= 200:
-		p1.health = 10000
 
 func _physics_process(delta):
 	

@@ -27,6 +27,7 @@ func enter() -> void:
 	special.ender_block_stun_frames = 18
 	special.ender_knockback = 150
 	special.ender_knockback_y = -600
+	special.ender_damage = 850
 	
 func process_input() -> P1State:	
 

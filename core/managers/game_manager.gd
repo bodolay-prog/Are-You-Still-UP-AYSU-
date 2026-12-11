@@ -200,11 +200,14 @@ func p1_update_health() -> void:
 	p1.health -= p2_attack_damage
 
 	
-func p2_update_health() -> void:
+func p2_update_health() -> void:	
 	health_p2._set_health(p2.health - p1_attack_damage)
 	p2.health -= p1_attack_damage
 
 func _process(delta: float) -> void:
+		
+	if Input.is_action_just_pressed("p1_back") or Input.is_action_just_pressed("p2_back"):
+			get_tree().change_scene_to_file("res://menus/main_menu/control.tscn")
 		
 	if p1 and p1.is_on_floor():
 		p1_is_on_right_side()

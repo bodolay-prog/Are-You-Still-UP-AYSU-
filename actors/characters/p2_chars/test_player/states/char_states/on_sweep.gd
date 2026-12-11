@@ -3,9 +3,11 @@ extends P2State
 
 @export
 var idle_state: P2State
+@onready var hit: AudioStreamPlayer = $"../../sfx/hit"
 
 func enter() -> void:
 	super()
+	hit.play()
 	parent.hurt.emit()
 
 func process_input() -> P2State: 

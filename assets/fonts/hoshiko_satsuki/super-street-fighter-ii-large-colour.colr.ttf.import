@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://dtrwi5mjyg2h"
-path="res://.godot/imported/Hoshiko Satsuki.ttf-705e95a1ad30518806daefff20c91417.fontdata"
+uid="uid://d3d1p6icmlj67"
+path="res://.godot/imported/super-street-fighter-ii-large-colour.colr.ttf-1ccdab50bd721ccc531942833f5a4dea.fontdata"
 
 [deps]
 
-source_file="res://hoshiko_satsuki/Hoshiko Satsuki.ttf"
-dest_files=["res://.godot/imported/Hoshiko Satsuki.ttf-705e95a1ad30518806daefff20c91417.fontdata"]
+source_file="res://assets/fonts/hoshiko_satsuki/super-street-fighter-ii-large-colour.colr.ttf"
+dest_files=["res://.godot/imported/super-street-fighter-ii-large-colour.colr.ttf-1ccdab50bd721ccc531942833f5a4dea.fontdata"]
 
 [params]
 

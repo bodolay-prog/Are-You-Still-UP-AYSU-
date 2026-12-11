@@ -27,10 +27,12 @@ func enter() -> void:
 	special.block_stun_frames = 10
 	special.knockback = 50
 	special.knockback_y = -185
+	special.damage = 600
 	special.ender_hit_stun_frames = 28
 	special.ender_block_stun_frames = 18
 	special.ender_knockback = 100
 	special.ender_knockback_y = -430
+	special.ender_damage = 750
 	
 func process_input() -> P2State:	
 

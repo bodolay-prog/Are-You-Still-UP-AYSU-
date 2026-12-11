@@ -65,13 +65,15 @@ func _on_character_button_pressed(button_name: String) -> void:
 
 func _process(delta: float) -> void:
 	
+	if Input.is_action_just_pressed("p1_back") or Input.is_action_just_pressed("p2_back"):
+			get_tree().change_scene_to_file("res://menus/main_menu/control.tscn")
+	
 	if current_player == 1:
 		main_text.text = "SELECIONHE O P1!"
 	
 	if current_player == 2:
 		main_text.text = "SELECIONHE O P2!"
 
-	
 
 func update_selection_ui() -> void:
 	# Zera ou configura cores/visibilidade
